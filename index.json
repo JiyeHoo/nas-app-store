@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:04:27.055Z",
+  "generatedAt": "2026-12-02T14:16:36.352Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -10,7 +10,7 @@
       "name": "EasyNVR 摄像头直播（预览）",
       "summary": "通过 NAS 应用控制台观看已接入 EasyNVR 的摄像头直播，需要先配置 EasyNVR 的 HLS 地址。",
       "shortDesc": "在电脑和手机上观看已接入 EasyNVR 的摄像头。",
-      "icon": "monitor",
+      "icon": "easynvr",
       "category": "other",
       "categoryLabel": "其他应用",
       "defaultDataSubdir": "CameraViewer",
