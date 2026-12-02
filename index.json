@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:03:49.838Z",
+  "generatedAt": "2026-12-02T15:20:08.816Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -346,26 +346,57 @@
     {
       "schemaVersion": 1,
       "id": "xray-proxy",
-      "name": "代理节点管理",
-      "summary": "为容器内应用提供独立的 Xray HTTP 与 SOCKS5 代理，支持订阅导入、连通性检测、节点切换与回退。",
-      "shortDesc": "容器内通用代理，支持全局代理、绕过中国大陆、按域名分流和直连。",
+      "name": "Xray 代理控制台",
+      "summary": "用浏览器管理容器内的 Xray HTTP 和 SOCKS5 代理，查看流量、管理订阅、分配出口并检测节点连通性。",
+      "shortDesc": "容器内通用代理，支持四种分流模式、独立 AI 出口与自动故障转移。",
       "icon": "xray",
       "category": "other",
       "categoryLabel": "网络工具",
       "preferredStorage": "system",
       "defaultDataSubdir": "Xray-Proxy",
       "highlights": [
-        "独立 Xray 进程，提供 HTTP 和可选 SOCKS5 代理",
-        "全局代理、绕过中国大陆、按域名分流和全部直连",
-        "导入节点或订阅，可选择 Cloudflare、GitHub 和 OpenAI 检测连通性"
+        "一键切换全局代理、绕过中国大陆、按域名分流或直连，可模拟规则命中",
+        "分别选择主出口和 AI 服务出口，实时查看速率、累计流量及节点延迟",
+        "支持订阅配额、定时刷新和可选自动故障转移"
       ],
-      "firstUseHint": "导入节点或订阅并选择代理模式，然后把容器内应用的 HTTP 或 SOCKS5 代理指向页面提供的回环地址。",
+      "firstUseHint": "导入节点或订阅，选择主出口与分流模式，然后把容器内应用的代理指向总览里的 HTTP 或 SOCKS5 入口。",
       "supportedArch": [
         "arm64",
         "x64"
       ],
-      "defaultVersion": "1.1.0",
+      "defaultVersion": "2.0.0",
       "versions": [
+        {
+          "version": "2.0.0",
+          "strategies": [
+            {
+              "type": "single-binary",
+              "arch": [
+                "arm64"
+              ],
+              "platform": [
+                "linux"
+              ],
+              "format": "tar.gz",
+              "binary": "bin/xray-proxy",
+              "url": "https://github.com/JiyeHoo/nas-xray-proxy/releases/download/v2.0.0/xray-proxy-v2.0.0-linux-arm64.tar.gz",
+              "sha256": "3335e9e7267551f72fb225124ad4e72a7dae9cac4c1e58c0b1a221679ea48f17"
+            },
+            {
+              "type": "single-binary",
+              "arch": [
+                "x64"
+              ],
+              "platform": [
+                "linux"
+              ],
+              "format": "tar.gz",
+              "binary": "bin/xray-proxy",
+              "url": "https://github.com/JiyeHoo/nas-xray-proxy/releases/download/v2.0.0/xray-proxy-v2.0.0-linux-x64.tar.gz",
+              "sha256": "335df9ea807684503e36f9794cb1f633828522d9e95e9f8034921211782964a5"
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "strategies": [
@@ -471,16 +502,20 @@
       },
       "screenshots": [
         {
-          "title": "代理节点与连通性检测（示例）",
-          "src": "screenshots/01-nodes.png"
+          "title": "总览与实时流量（示例）",
+          "src": "screenshots/v2-01-overview.png"
         },
         {
-          "title": "订阅与导入",
-          "src": "screenshots/02-subscriptions.png"
+          "title": "节点测速与延迟卡片（示例）",
+          "src": "screenshots/v2-02-nodes.png"
         },
         {
-          "title": "代理模式与容器应用接入",
-          "src": "screenshots/03-routing.png"
+          "title": "AI 专用出口与规则检测（示例）",
+          "src": "screenshots/v2-03-routing.png"
+        },
+        {
+          "title": "手机端浅色总览（示例）",
+          "src": "screenshots/v2-04-mobile.png"
         }
       ]
     }
@@ -543,22 +578,28 @@
       },
       "screenshots": [
         {
-          "path": "apps/xray-proxy/screenshots/01-nodes.png",
-          "sha256": "06df1441e74526d3cd7893b0dd203b68db6b816959b46dfc7ae0ca07afff6b98",
-          "bytes": 382166,
-          "title": "代理节点与连通性检测（示例）"
+          "path": "apps/xray-proxy/screenshots/v2-01-overview.png",
+          "sha256": "ff839291ea84ef58eb48f96ffd171b52cfc6e0267a4a88e514facac83dfd2139",
+          "bytes": 340383,
+          "title": "总览与实时流量（示例）"
         },
         {
-          "path": "apps/xray-proxy/screenshots/02-subscriptions.png",
-          "sha256": "787620941789b20f9f3bdb9813683752a36d112377826501b0b812c63e827110",
-          "bytes": 211764,
-          "title": "订阅与导入"
+          "path": "apps/xray-proxy/screenshots/v2-02-nodes.png",
+          "sha256": "7d11c06587ca6bc9cfb6dfdf8f52b905a8b9602c3e43bc8a84afb87642f4aa2f",
+          "bytes": 320073,
+          "title": "节点测速与延迟卡片（示例）"
         },
         {
-          "path": "apps/xray-proxy/screenshots/03-routing.png",
-          "sha256": "20ea6941f7a013bc893117efbe5c7607e0dec992db285c7153cda30a8c08e13c",
-          "bytes": 312705,
-          "title": "代理模式与容器应用接入"
+          "path": "apps/xray-proxy/screenshots/v2-03-routing.png",
+          "sha256": "a7626dff7edfd5fe351cd37e81228139b9f71308cf76eab4c3f3ae2e0279c1bb",
+          "bytes": 359090,
+          "title": "AI 专用出口与规则检测（示例）"
+        },
+        {
+          "path": "apps/xray-proxy/screenshots/v2-04-mobile.png",
+          "sha256": "5bd8a993863c62110d0b72b1327484ac5a1ad98d74b2c5dbc503f74d9c8a299a",
+          "bytes": 169711,
+          "title": "手机端浅色总览（示例）"
         }
       ]
     }
