@@ -14,8 +14,31 @@
   ],
   "firstUseHint": "先准备能播放的 EasyNVR HLS 地址。打开应用后，按页面显示的路径编辑 cameras.json，再刷新通道。",
   "supportedArch": ["arm64", "x64"],
-  "defaultVersion": "0.1.0",
+  "defaultVersion": "0.1.1",
   "versions": [
+    {
+      "version": "0.1.1",
+      "strategies": [
+        {
+          "type": "single-binary",
+          "arch": ["arm64"],
+          "platform": ["linux"],
+          "format": "raw",
+          "binary": "nas-camera-viewer",
+          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.1/nas-camera-viewer-linux-arm64",
+          "sha256": "ea374080da4d8bc629d5d18de1593e21fc79cfb2612d4cfefe0bf71c0f3badf4"
+        },
+        {
+          "type": "single-binary",
+          "arch": ["x64"],
+          "platform": ["linux"],
+          "format": "raw",
+          "binary": "nas-camera-viewer",
+          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.1/nas-camera-viewer-linux-amd64",
+          "sha256": "30c98d4880de3af62cc2f723ef9b0088fad52975ce4c2fd66f076d000ae5e96e"
+        }
+      ]
+    },
     {
       "version": "0.1.0",
       "strategies": [
