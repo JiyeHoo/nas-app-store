@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:16:39.873Z",
+  "generatedAt": "2026-12-02T14:23:39.431Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -19,6 +19,12 @@
         "支持 NAS 可以访问的 EasyNVR 局域网 HLS 地址"
       ],
       "firstUseHint": "先准备能播放的 EasyNVR HLS 地址。打开应用后，按页面显示的路径编辑 cameras.json，再刷新通道。",
+      "screenshots": [
+        {
+          "title": "模拟通道直播",
+          "src": "screenshots/01-live-demo.png"
+        }
+      ],
       "supportedArch": [
         "arm64",
         "x64"
@@ -446,5 +452,46 @@
         "websocketPaths": []
       }
     }
-  ]
+  ],
+  "media": {
+    "camera-viewer": {
+      "icon": {
+        "path": "apps/camera-viewer/icon.png",
+        "sha256": "2e582b2770e46f3dc9c9879164bf27e424eda6db574b0eb350088f21246c7605",
+        "bytes": 28792
+      },
+      "screenshots": [
+        {
+          "path": "apps/camera-viewer/screenshots/01-live-demo.png",
+          "sha256": "96df4c2985ce48bace70b0013fc4e5d6ffcf444fa6e5cba609d8b0e7d98758ab",
+          "bytes": 92158,
+          "title": "模拟通道直播"
+        }
+      ]
+    },
+    "dsh": {
+      "icon": {
+        "path": "apps/dsh/icon.png",
+        "sha256": "dfbf42e79fa2a44fedb67497efa81e897e446f64b313531738f32974a117602c",
+        "bytes": 21220
+      },
+      "screenshots": []
+    },
+    "filebrowser": {
+      "icon": {
+        "path": "apps/filebrowser/icon.png",
+        "sha256": "dd4a28deff8b4d403a9241df7faf69aca5ccad7386db902c12942e5a18f8f6ee",
+        "bytes": 9367
+      },
+      "screenshots": []
+    },
+    "xray-proxy": {
+      "icon": {
+        "path": "apps/xray-proxy/icon.png",
+        "sha256": "f00b1da9306556baaa80fd1e631ba48ace96d2c57fea4ebacce431d7ffd3aa03",
+        "bytes": 6891
+      },
+      "screenshots": []
+    }
+  }
 }
