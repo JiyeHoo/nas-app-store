@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:16:36.352Z",
+  "generatedAt": "2026-12-02T14:16:39.873Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -356,7 +356,7 @@
       "name": "代理节点管理",
       "summary": "给 DeepSeek Harness 的 GPT 等应用提供独立的 Xray 出口，支持导入订阅、检测连通和切换节点。",
       "shortDesc": "导入节点，实测 OpenAI 连通性，一键切换与回退。",
-      "icon": "monitor",
+      "icon": "xray",
       "category": "other",
       "categoryLabel": "网络工具",
       "preferredStorage": "system",
