@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:55:45.858Z",
+  "generatedAt": "2026-12-02T16:04:41.448Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -8,18 +8,19 @@
       "schemaVersion": 1,
       "id": "camera-viewer",
       "name": "EasyNVR 摄像头与录像",
-      "summary": "三步添加 EasyNVR 摄像头，查看直播、抓拍并把录像保存到选定的 NAS 机械硬盘。",
-      "shortDesc": "看直播、抓拍、录像和回放，视频按摄像头和日期保存在 NAS。",
+      "summary": "在支持的 NAS 上直接授权接入小米摄像头，查看直播、抓拍并把录像保存到选定的机械硬盘。",
+      "shortDesc": "接入米家摄像头，看直播、抓拍、录像和回放。也支持已有 EasyNVR 通道。",
       "icon": "easynvr",
       "category": "other",
       "categoryLabel": "其他应用",
       "defaultDataSubdir": "EasyNVR-Recordings",
       "highlights": [
-        "网页添加 EasyNVR 通道并测试画面，支持电脑四分屏和手机监控",
+        "在 NAS 内安装接入服务，手机授权米家账号，验证画面后自动添加",
         "自动或手动录像、抓拍和按日期回放，支持下载录像",
-        "可选择机械硬盘目录并设置保留天数、容量上限和预留空间"
+        "可选择机械硬盘目录并设置保留天数、容量上限和预留空间",
+        "支持电脑四分屏、手机监控，以及手动接入已有 EasyNVR HLS 通道"
       ],
-      "firstUseHint": "在 EasyNVR 开启 HLS 并复制通道分享地址。打开本应用点「添加摄像头」，需要录像时选好机械硬盘目录。",
+      "firstUseHint": "打开「连接小米摄像头」，在 NAS 内安装接入服务。用迅雷私有云手机入口或 HTTPS 授权米家，选择摄像头后即可查看画面。",
       "screenshots": [
         {
           "title": "桌面四分屏（模拟画面）",
@@ -36,14 +37,49 @@
         {
           "title": "手机切换通道（模拟画面）",
           "src": "screenshots/40-mobile.png"
+        },
+        {
+          "title": "手机连接小米摄像头",
+          "src": "screenshots/50-xiaomi-setup.png"
         }
       ],
       "supportedArch": [
         "arm64",
         "x64"
       ],
-      "defaultVersion": "1.0.0",
+      "defaultVersion": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "strategies": [
+            {
+              "type": "single-binary",
+              "arch": [
+                "arm64"
+              ],
+              "platform": [
+                "linux"
+              ],
+              "format": "raw",
+              "binary": "nas-camera-viewer",
+              "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v1.1.0/nas-camera-viewer-linux-arm64",
+              "sha256": "38047719c6d7c95039ae12b3a62739f08d6ca2eb6dcef7d27905699d6ab1af97"
+            },
+            {
+              "type": "single-binary",
+              "arch": [
+                "x64"
+              ],
+              "platform": [
+                "linux"
+              ],
+              "format": "raw",
+              "binary": "nas-camera-viewer",
+              "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v1.1.0/nas-camera-viewer-linux-amd64",
+              "sha256": "96fac50822714ebcc83954dbc538a32967f878f79ae56fa6fce20db41c6a3da4"
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "strategies": [
@@ -614,6 +650,12 @@
           "sha256": "698c141f31edc505097be9909605f4f570c94ffe721a83fc5728a3d53ff3711e",
           "bytes": 74792,
           "title": "手机切换通道（模拟画面）"
+        },
+        {
+          "path": "apps/camera-viewer/screenshots/50-xiaomi-setup.png",
+          "sha256": "960a724ee1cab5e8eea87933422d8142dffd6943c6d6dc6b0e45aa63e85e3268",
+          "bytes": 67548,
+          "title": "手机连接小米摄像头"
         }
       ]
     },
