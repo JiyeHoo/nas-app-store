@@ -92,5 +92,19 @@
     "authMode": "relay-gateway-session",
     "stripPrefix": true,
     "websocketPaths": []
-  }
+  },
+  "screenshots": [
+    {
+      "title": "节点管理与测速（示例）",
+      "src": "screenshots/01-nodes.png"
+    },
+    {
+      "title": "订阅与导入",
+      "src": "screenshots/02-subscriptions.png"
+    },
+    {
+      "title": "分流与 DeepSeek Harness 接入",
+      "src": "screenshots/03-routing.png"
+    }
+  ]
 }
