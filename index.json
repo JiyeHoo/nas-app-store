@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:04:41.448Z",
+  "generatedAt": "2026-12-02T16:11:27.549Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -396,13 +396,44 @@
         "分别选择主出口和 AI 服务出口，实时查看速率、累计流量及节点延迟",
         "支持订阅配额、定时刷新和可选自动故障转移"
       ],
-      "firstUseHint": "确认顶栏代理服务已开启，在「代理节点」从 NAS 容器测速并选主出口，再到总览测试当前入口。AI 专用出口可按需启用。",
+      "firstUseHint": "在「代理节点」从 NAS 容器测速并选主出口。代理关闭时也能测速。开启代理后可到总览测试当前入口。",
       "supportedArch": [
         "arm64",
         "x64"
       ],
-      "defaultVersion": "2.0.2",
+      "defaultVersion": "2.0.3",
       "versions": [
+        {
+          "version": "2.0.3",
+          "strategies": [
+            {
+              "type": "single-binary",
+              "arch": [
+                "arm64"
+              ],
+              "platform": [
+                "linux"
+              ],
+              "format": "tar.gz",
+              "binary": "bin/xray-proxy",
+              "url": "https://github.com/JiyeHoo/nas-xray-proxy/releases/download/v2.0.3/xray-proxy-v2.0.3-linux-arm64.tar.gz",
+              "sha256": "97f419b756189267776ddc0a43d9cc3379eb0e40bce5f3110381f6864fdbba01"
+            },
+            {
+              "type": "single-binary",
+              "arch": [
+                "x64"
+              ],
+              "platform": [
+                "linux"
+              ],
+              "format": "tar.gz",
+              "binary": "bin/xray-proxy",
+              "url": "https://github.com/JiyeHoo/nas-xray-proxy/releases/download/v2.0.3/xray-proxy-v2.0.3-linux-x64.tar.gz",
+              "sha256": "7ec7e2a6d42f1e66cff95ad2257517fa8a0ea41181e447e393e3f6d487ac21f4"
+            }
+          ]
+        },
         {
           "version": "2.0.2",
           "strategies": [
@@ -601,20 +632,20 @@
       },
       "screenshots": [
         {
-          "title": "代理服务已开启，等待选择主出口（示例）",
-          "src": "screenshots/v202-01-overview.png"
+          "title": "代理服务关闭时仍可去测速（示例）",
+          "src": "screenshots/v203-01-overview.png"
         },
         {
-          "title": "NAS 容器发起节点测速（示例）",
-          "src": "screenshots/v202-02-nodes.png"
+          "title": "NAS 容器在代理关闭时完成节点测速（示例）",
+          "src": "screenshots/v203-02-nodes.png"
         },
         {
-          "title": "验证选好主节点后的代理入口（示例）",
-          "src": "screenshots/v202-03-ready.png"
+          "title": "代理开启后可测试当前入口（示例）",
+          "src": "screenshots/v203-03-ready.png"
         },
         {
-          "title": "手机端的代理状态与配置指引（示例）",
-          "src": "screenshots/v202-04-mobile.png"
+          "title": "手机端的代理关闭与节点测速（示例）",
+          "src": "screenshots/v203-04-mobile.png"
         }
       ]
     }
@@ -683,28 +714,28 @@
       },
       "screenshots": [
         {
-          "path": "apps/xray-proxy/screenshots/v202-01-overview.png",
-          "sha256": "1b54a0803ba1a5696a5685a065f56ef57f4d430854ceb2e089d9119fd77d3cde",
-          "bytes": 351694,
-          "title": "代理服务已开启，等待选择主出口（示例）"
+          "path": "apps/xray-proxy/screenshots/v203-01-overview.png",
+          "sha256": "bf357d306a418949654765b1c9f83b6d00d309259a29ee95290b7d67498b03b5",
+          "bytes": 238902,
+          "title": "代理服务关闭时仍可去测速（示例）"
         },
         {
-          "path": "apps/xray-proxy/screenshots/v202-02-nodes.png",
-          "sha256": "8764b9a3ef7bd26269b5ace3b6abbbe73b6199d0c9212e7ecff3961764288c7b",
-          "bytes": 348779,
-          "title": "NAS 容器发起节点测速（示例）"
+          "path": "apps/xray-proxy/screenshots/v203-02-nodes.png",
+          "sha256": "47cc91b7dd11fb8c08b63e40cf9e7ad440fac398bd241e7ab7c3d0039b4b2df9",
+          "bytes": 324718,
+          "title": "NAS 容器在代理关闭时完成节点测速（示例）"
         },
         {
-          "path": "apps/xray-proxy/screenshots/v202-03-ready.png",
-          "sha256": "77da4ba42beab225bdf290dc05a3aa8cd456b1fb7ac1252442fcac8743ddff3e",
-          "bytes": 348175,
-          "title": "验证选好主节点后的代理入口（示例）"
+          "path": "apps/xray-proxy/screenshots/v203-03-ready.png",
+          "sha256": "73b9481b1fdee3dee632016cdfc39b2b00232014e94a7e680871d2dd2c4df68c",
+          "bytes": 339457,
+          "title": "代理开启后可测试当前入口（示例）"
         },
         {
-          "path": "apps/xray-proxy/screenshots/v202-04-mobile.png",
-          "sha256": "256a232160f8dc85af3887726fd07ce0aa1d4619b92567f3137354f611989e9f",
-          "bytes": 177715,
-          "title": "手机端的代理状态与配置指引（示例）"
+          "path": "apps/xray-proxy/screenshots/v203-04-mobile.png",
+          "sha256": "85f449491e21b238fdcc81b7ee0e6d364087e33b92a0880f4f549958a8bf3fc9",
+          "bytes": 168316,
+          "title": "手机端的代理关闭与节点测速（示例）"
         }
       ]
     }
