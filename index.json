@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:26:00.171Z",
+  "generatedAt": "2026-12-02T14:26:44.439Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -21,8 +21,12 @@
       "firstUseHint": "先准备能播放的 EasyNVR HLS 地址。打开应用后，按页面显示的路径编辑 cameras.json，再刷新通道。",
       "screenshots": [
         {
-          "title": "模拟通道直播",
+          "title": "桌面直播（模拟画面）",
           "src": "screenshots/01-live-demo.png"
+        },
+        {
+          "title": "手机切换通道（模拟画面）",
+          "src": "screenshots/02-live-mobile.png"
         }
       ],
       "supportedArch": [
@@ -479,7 +483,13 @@
           "path": "apps/camera-viewer/screenshots/01-live-demo.png",
           "sha256": "96df4c2985ce48bace70b0013fc4e5d6ffcf444fa6e5cba609d8b0e7d98758ab",
           "bytes": 92158,
-          "title": "模拟通道直播"
+          "title": "桌面直播（模拟画面）"
+        },
+        {
+          "path": "apps/camera-viewer/screenshots/02-live-mobile.png",
+          "sha256": "88c84e5b47fd9102acdfeb4cab8766401d55c8b74436f9aef3ff3000d3cc78d5",
+          "bytes": 19761,
+          "title": "手机切换通道（模拟画面）"
         }
       ]
     },
