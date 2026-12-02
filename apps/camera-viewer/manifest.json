@@ -14,7 +14,7 @@
     "可选择机械硬盘目录并设置保留天数、容量上限和预留空间",
     "支持电脑四分屏、手机监控，以及手动接入已有 EasyNVR HLS 通道"
   ],
-  "firstUseHint": "打开「连接小米摄像头」，启动内置接入服务，用迅雷私有云手机入口或 HTTPS 授权米家。选择摄像头后即可查看画面。",
+  "firstUseHint": "打开「连接小米摄像头」并启动接入服务。电脑使用 NAS 的 HTTPS 入口，手机可使用迅雷私有云入口授权米家。选择摄像头后，应用会先测流。",
   "screenshots": [
     {
       "title": "桌面四分屏（模拟画面）",
@@ -41,8 +41,39 @@
     "arm64",
     "x64"
   ],
-  "defaultVersion": "1.2.0",
+  "defaultVersion": "1.2.1",
   "versions": [
+    {
+      "version": "1.2.1",
+      "strategies": [
+        {
+          "type": "single-binary",
+          "arch": [
+            "arm64"
+          ],
+          "platform": [
+            "linux"
+          ],
+          "format": "tar.gz",
+          "binary": "nas-camera-viewer",
+          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v1.2.1/nas-camera-viewer-linux-arm64.tar.gz",
+          "sha256": "e33a68a55c2efc6798fdf374cdb492a66ea2920bec0eebf2c09cfd42daa19a87"
+        },
+        {
+          "type": "single-binary",
+          "arch": [
+            "x64"
+          ],
+          "platform": [
+            "linux"
+          ],
+          "format": "tar.gz",
+          "binary": "nas-camera-viewer",
+          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v1.2.1/nas-camera-viewer-linux-amd64.tar.gz",
+          "sha256": "15b8d87229efd310f20b8fc0b4b23ec179eb35ae0d76da49032b06c306990fb2"
+        }
+      ]
+    },
     {
       "version": "1.2.0",
       "strategies": [
