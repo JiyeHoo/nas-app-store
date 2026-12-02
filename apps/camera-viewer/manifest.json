@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "camera-viewer",
+  "name": "EasyNVR 摄像头直播（预览）",
+  "summary": "通过 NAS 应用控制台观看已接入 EasyNVR 的摄像头直播，需要先配置 EasyNVR 的 HLS 地址。",
+  "shortDesc": "在电脑和手机上观看已接入 EasyNVR 的摄像头。",
+  "icon": "monitor",
+  "category": "other",
+  "categoryLabel": "其他应用",
+  "defaultDataSubdir": "CameraViewer",
+  "highlights": [
+    "沿用应用控制台登录，可按名称切换直播通道",
+    "支持 NAS 可以访问的 EasyNVR 局域网 HLS 地址"
+  ],
+  "firstUseHint": "先准备能播放的 EasyNVR HLS 地址。打开应用后，按页面显示的路径编辑 cameras.json，再刷新通道。",
+  "supportedArch": ["arm64", "x64"],
+  "defaultVersion": "0.1.0",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "strategies": [
+        {
+          "type": "single-binary",
+          "arch": ["arm64"],
+          "platform": ["linux"],
+          "format": "raw",
+          "binary": "nas-camera-viewer",
+          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.0/nas-camera-viewer-linux-arm64",
+          "sha256": "bc01604133629501ba54c5e7e2cbb9b9edb5bef5249aa1e5881b69d64312011a"
+        },
+        {
+          "type": "single-binary",
+          "arch": ["x64"],
+          "platform": ["linux"],
+          "format": "raw",
+          "binary": "nas-camera-viewer",
+          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.0/nas-camera-viewer-linux-amd64",
+          "sha256": "2c0935b12d31cfd49f75863a39248c6fd7235fa592b2fbf3580ee49977dfd896"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "homeDir": "home",
+    "defaultWorkspace": "workspace",
+    "allowCustomNasMount": false,
+    "permissionsNote": "应用主目录保存通道配置。录像由 EasyNVR 管理。"
+  },
+  "runtime": {
+    "adapter": "process",
+    "wrapper": "generic-process",
+    "bindHost": "127.0.0.1",
+    "defaultPort": 3093,
+    "argsTemplate": [
+      "--host", "{{BIND_HOST}}",
+      "--port", "{{PORT}}",
+      "--mount", "{{MOUNT_PATH}}",
+      "--config", "{{HOME_DIR}}/cameras.json"
+    ],
+    "readiness": {
+      "type": "http",
+      "path": "{{MOUNT_PATH}}/health",
+      "expectedStatuses": [200],
+      "timeoutMs": 15000
+    }
+  },
+  "routing": {
+    "defaultSlug": "camera-viewer",
+    "authMode": "relay-gateway-session",
+    "stripPrefix": false,
+    "websocketPaths": []
+  }
+}
