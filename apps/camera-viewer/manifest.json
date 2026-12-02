@@ -4,7 +4,7 @@
   "name": "EasyNVR 摄像头直播（预览）",
   "summary": "通过 NAS 应用控制台观看已接入 EasyNVR 的摄像头直播，需要先配置 EasyNVR 的 HLS 地址。",
   "shortDesc": "在电脑和手机上观看已接入 EasyNVR 的摄像头。",
-  "icon": "monitor",
+  "icon": "easynvr",
   "category": "other",
   "categoryLabel": "其他应用",
   "defaultDataSubdir": "CameraViewer",
