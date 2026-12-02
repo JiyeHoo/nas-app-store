@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:47:25.440Z",
+  "generatedAt": "2026-12-02T16:49:06.327Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -15,7 +15,7 @@
       "categoryLabel": "其他应用",
       "defaultDataSubdir": "EasyNVR-Recordings",
       "highlights": [
-        "应用随附 go2rtc。手机授权米家并选择摄像头，NAS 自动测流和添加",
+        "应用随附 go2rtc。授权米家后，NAS 自动测流并添加选中的摄像头",
         "自动或手动录像、抓拍和按日期回放，支持下载录像",
         "可选择机械硬盘目录并设置保留天数、容量上限和预留空间",
         "支持电脑四分屏、手机监控，以及手动接入已有 EasyNVR HLS 通道"
