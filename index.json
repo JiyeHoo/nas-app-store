@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:01:14.918Z",
+  "generatedAt": "2026-12-02T14:04:27.055Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -23,8 +23,39 @@
         "arm64",
         "x64"
       ],
-      "defaultVersion": "0.1.0",
+      "defaultVersion": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "strategies": [
+            {
+              "type": "single-binary",
+              "arch": [
+                "arm64"
+              ],
+              "platform": [
+                "linux"
+              ],
+              "format": "raw",
+              "binary": "nas-camera-viewer",
+              "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.1/nas-camera-viewer-linux-arm64",
+              "sha256": "ea374080da4d8bc629d5d18de1593e21fc79cfb2612d4cfefe0bf71c0f3badf4"
+            },
+            {
+              "type": "single-binary",
+              "arch": [
+                "x64"
+              ],
+              "platform": [
+                "linux"
+              ],
+              "format": "raw",
+              "binary": "nas-camera-viewer",
+              "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.1/nas-camera-viewer-linux-amd64",
+              "sha256": "30c98d4880de3af62cc2f723ef9b0088fad52975ce4c2fd66f076d000ae5e96e"
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "strategies": [
