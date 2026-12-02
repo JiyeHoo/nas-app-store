@@ -1,68 +1,71 @@
 {
   "schemaVersion": 1,
   "id": "camera-viewer",
-  "name": "EasyNVR 摄像头直播（预览）",
-  "summary": "通过 NAS 应用控制台观看已接入 EasyNVR 的摄像头直播，需要先配置 EasyNVR 的 HLS 地址。",
-  "shortDesc": "在电脑和手机上观看已接入 EasyNVR 的摄像头。",
+  "name": "EasyNVR 摄像头与录像",
+  "summary": "三步添加 EasyNVR 摄像头，查看直播、抓拍并把录像保存到选定的 NAS 机械硬盘。",
+  "shortDesc": "看直播、抓拍、录像和回放，视频按摄像头和日期保存在 NAS。",
   "icon": "easynvr",
   "category": "other",
   "categoryLabel": "其他应用",
-  "defaultDataSubdir": "CameraViewer",
+  "defaultDataSubdir": "EasyNVR-Recordings",
   "highlights": [
-    "沿用应用控制台登录，可按名称切换直播通道",
-    "支持 NAS 可以访问的 EasyNVR 局域网 HLS 地址"
+    "网页添加 EasyNVR 通道并测试画面，支持电脑四分屏和手机监控",
+    "自动或手动录像、抓拍和按日期回放，支持下载录像",
+    "可选择机械硬盘目录并设置保留天数、容量上限和预留空间"
   ],
-  "firstUseHint": "先准备能播放的 EasyNVR HLS 地址。打开应用后，按页面显示的路径编辑 cameras.json，再刷新通道。",
+  "firstUseHint": "在 EasyNVR 开启 HLS 并复制通道分享地址。打开本应用点「添加摄像头」，需要录像时选好机械硬盘目录。",
   "screenshots": [
-    {"title":"桌面直播（模拟画面）","src":"screenshots/01-live-demo.png"},
-    {"title":"手机切换通道（模拟画面）","src":"screenshots/02-live-mobile.png"}
-  ],
-  "supportedArch": ["arm64", "x64"],
-  "defaultVersion": "0.1.1",
-  "versions": [
     {
-      "version": "0.1.1",
-      "strategies": [
-        {
-          "type": "single-binary",
-          "arch": ["arm64"],
-          "platform": ["linux"],
-          "format": "raw",
-          "binary": "nas-camera-viewer",
-          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.1/nas-camera-viewer-linux-arm64",
-          "sha256": "ea374080da4d8bc629d5d18de1593e21fc79cfb2612d4cfefe0bf71c0f3badf4"
-        },
-        {
-          "type": "single-binary",
-          "arch": ["x64"],
-          "platform": ["linux"],
-          "format": "raw",
-          "binary": "nas-camera-viewer",
-          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.1/nas-camera-viewer-linux-amd64",
-          "sha256": "30c98d4880de3af62cc2f723ef9b0088fad52975ce4c2fd66f076d000ae5e96e"
-        }
-      ]
+      "title": "桌面四分屏（模拟画面）",
+      "src": "screenshots/10-live.png"
     },
     {
-      "version": "0.1.0",
+      "title": "按摄像头和日期回放（模拟录像）",
+      "src": "screenshots/20-recordings.png"
+    },
+    {
+      "title": "三步添加摄像头",
+      "src": "screenshots/30-wizard.png"
+    },
+    {
+      "title": "手机切换通道（模拟画面）",
+      "src": "screenshots/40-mobile.png"
+    }
+  ],
+  "supportedArch": [
+    "arm64",
+    "x64"
+  ],
+  "defaultVersion": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
       "strategies": [
         {
           "type": "single-binary",
-          "arch": ["arm64"],
-          "platform": ["linux"],
+          "arch": [
+            "arm64"
+          ],
+          "platform": [
+            "linux"
+          ],
           "format": "raw",
           "binary": "nas-camera-viewer",
-          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.0/nas-camera-viewer-linux-arm64",
-          "sha256": "bc01604133629501ba54c5e7e2cbb9b9edb5bef5249aa1e5881b69d64312011a"
+          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v1.0.0/nas-camera-viewer-linux-arm64",
+          "sha256": "c47139ca8fb5d8441707e458a6be346fe2d2293da1a43f75d14682ef738a138c"
         },
         {
           "type": "single-binary",
-          "arch": ["x64"],
-          "platform": ["linux"],
+          "arch": [
+            "x64"
+          ],
+          "platform": [
+            "linux"
+          ],
           "format": "raw",
           "binary": "nas-camera-viewer",
-          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v0.1.0/nas-camera-viewer-linux-amd64",
-          "sha256": "2c0935b12d31cfd49f75863a39248c6fd7235fa592b2fbf3580ee49977dfd896"
+          "url": "https://github.com/JiyeHoo/nas-camera-viewer/releases/download/v1.0.0/nas-camera-viewer-linux-amd64",
+          "sha256": "34e95b05c4b598f0125d7767cbef9ef6a350a6062b17bd67e8847810968b6e0f"
         }
       ]
     }
@@ -71,7 +74,7 @@
     "homeDir": "home",
     "defaultWorkspace": "workspace",
     "allowCustomNasMount": false,
-    "permissionsNote": "应用主目录保存通道配置。录像由 EasyNVR 管理。"
+    "permissionsNote": "摄像头地址保存在应用私有目录。录像和抓拍写入选定的机械硬盘目录。"
   },
   "runtime": {
     "adapter": "process",
@@ -79,15 +82,25 @@
     "bindHost": "127.0.0.1",
     "defaultPort": 3093,
     "argsTemplate": [
-      "--host", "{{BIND_HOST}}",
-      "--port", "{{PORT}}",
-      "--mount", "{{MOUNT_PATH}}",
-      "--config", "{{HOME_DIR}}/cameras.json"
+      "--host",
+      "{{BIND_HOST}}",
+      "--port",
+      "{{PORT}}",
+      "--mount",
+      "{{MOUNT_PATH}}",
+      "--home",
+      "{{HOME_DIR}}",
+      "--config",
+      "{{HOME_DIR}}/cameras.json",
+      "--recordings-dir",
+      "{{WORKSPACE_DIR}}"
     ],
     "readiness": {
       "type": "http",
       "path": "{{MOUNT_PATH}}/health",
-      "expectedStatuses": [200],
+      "expectedStatuses": [
+        200
+      ],
       "timeoutMs": 15000
     }
   },
@@ -96,5 +109,6 @@
     "authMode": "relay-gateway-session",
     "stripPrefix": false,
     "websocketPaths": []
-  }
+  },
+  "preferredStorage": "hdd"
 }
