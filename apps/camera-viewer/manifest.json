@@ -14,7 +14,8 @@
   ],
   "firstUseHint": "先准备能播放的 EasyNVR HLS 地址。打开应用后，按页面显示的路径编辑 cameras.json，再刷新通道。",
   "screenshots": [
-    {"title":"模拟通道直播","src":"screenshots/01-live-demo.png"}
+    {"title":"桌面直播（模拟画面）","src":"screenshots/01-live-demo.png"},
+    {"title":"手机切换通道（模拟画面）","src":"screenshots/02-live-mobile.png"}
   ],
   "supportedArch": ["arm64", "x64"],
   "defaultVersion": "0.1.1",
