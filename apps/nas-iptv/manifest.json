@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "nas-iptv",
+  "name": "电视直播订阅",
+  "summary": "在浏览器里看直播、切换频道，也可把已有的 M3U/HLS 源订阅到局域网电视。",
+  "shortDesc": "网页直接看直播、搜台和收藏，也支持电视订阅。",
+  "icon": "media",
+  "category": "other",
+  "categoryLabel": "影音",
+  "defaultDataSubdir": "电视直播订阅",
+  "firstUseHint": "先添加你已有的直播源并选台。需要在电视上看时，再按「电视接入」引导开启局域网订阅。",
+  "highlights": [
+    "打开应用直接观看、搜索和收藏频道",
+    "接入已有本机或局域网 M3U/HLS 服务",
+    "电视播放器可使用独立的免登录局域网订阅"
+  ],
+  "screenshots": [
+    {
+      "title": "网页播放、频道搜索与收藏",
+      "src": "screenshots/01-watch.png"
+    }
+  ],
+  "supportedArch": [
+    "arm64",
+    "x64"
+  ],
+  "defaultVersion": "1.1.0",
+  "versions": [
+    {
+      "version": "1.1.0",
+      "strategies": [
+        {
+          "type": "single-binary",
+          "arch": [
+            "arm64",
+            "x64"
+          ],
+          "platform": [
+            "linux"
+          ],
+          "format": "tar.gz",
+          "binary": "bin/nas-iptv.mjs",
+          "url": "https://github.com/JiyeHoo/nas-iptv/releases/download/v1.1.0/nas-iptv-linux-v1.1.0.tar.gz",
+          "sha256": "7a659c9b1bba8b6225e9a9024405a0b5c8ea2db77e21cc8e455a82d68273fbd0"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "homeDir": "home",
+    "defaultWorkspace": "workspace",
+    "allowCustomNasMount": false,
+    "permissionsNote": "只保存订阅配置，不存放录像。"
+  },
+  "runtime": {
+    "adapter": "process",
+    "wrapper": "generic-process",
+    "defaultPort": 3094,
+    "bindHost": "127.0.0.1",
+    "requiresRestartOnOriginsChange": false,
+    "argsTemplate": [
+      "--host",
+      "{{BIND_HOST}}",
+      "--port",
+      "{{PORT}}",
+      "--mount",
+      "{{MOUNT_PATH}}",
+      "--home",
+      "{{HOME_DIR}}"
+    ],
+    "readiness": {
+      "type": "http",
+      "path": "{{MOUNT_PATH}}/readyz",
+      "expectedStatuses": [
+        200
+      ],
+      "timeoutMs": 15000
+    }
+  },
+  "routing": {
+    "defaultSlug": "nas-iptv",
+    "authMode": "relay-gateway-session",
+    "stripPrefix": false,
+    "websocketPaths": []
+  }
+}
