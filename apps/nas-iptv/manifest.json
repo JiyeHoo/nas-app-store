@@ -11,7 +11,7 @@
   "firstUseHint": "先添加你已有的直播源并选台。需要在电视上看时，再按「电视接入」引导开启局域网订阅。",
   "highlights": [
     "打开应用直接观看、搜索和收藏频道",
-    "接入已有本机或局域网 M3U/HLS 服务",
+    "支持公网订阅及本机、局域网 M3U/HLS 源",
     "电视播放器可使用独立的免登录局域网订阅"
   ],
   "screenshots": [
@@ -24,8 +24,27 @@
     "arm64",
     "x64"
   ],
-  "defaultVersion": "1.1.0",
+  "defaultVersion": "1.2.0",
   "versions": [
+    {
+      "version": "1.2.0",
+      "strategies": [
+        {
+          "type": "single-binary",
+          "arch": [
+            "arm64",
+            "x64"
+          ],
+          "platform": [
+            "linux"
+          ],
+          "format": "tar.gz",
+          "binary": "bin/nas-iptv.mjs",
+          "url": "https://github.com/JiyeHoo/nas-iptv/releases/download/v1.2.0/nas-iptv-linux-v1.2.0.tar.gz",
+          "sha256": "ef0c5d8be9fc7f7afaf32ee0f5eaecb081f7c70a228bd09cfd617413c6f72e21"
+        }
+      ]
+    },
     {
       "version": "1.1.0",
       "strategies": [
