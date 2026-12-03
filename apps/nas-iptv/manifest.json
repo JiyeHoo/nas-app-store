@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "nas-iptv",
+  "name": "电视直播订阅",
+  "summary": "接入本机或局域网已有的 M3U/HLS 源，在家庭网络用电视播放器订阅。",
+  "shortDesc": "把已有直播源添加到电视或盒子。",
+  "icon": "media",
+  "category": "other",
+  "categoryLabel": "影音",
+  "defaultDataSubdir": "电视直播订阅",
+  "firstUseHint": "填写已有直播源。首次按页面引导关联局域网播放入口，然后复制 M3U 地址到电视播放器。",
+  "highlights": [
+    "接入已有 ysp-live 或同源 M3U/HLS 服务",
+    "家庭局域网播放器直接添加订阅地址",
+    "在管理页开启或停止电视订阅"
+  ],
+  "screenshots": [
+    {
+      "title": "设置直播源和电视入口",
+      "src": "screenshots/01-setup.png"
+    }
+  ],
+  "supportedArch": [
+    "arm64",
+    "x64"
+  ],
+  "defaultVersion": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "strategies": [
+        {
+          "type": "single-binary",
+          "arch": [
+            "arm64",
+            "x64"
+          ],
+          "platform": [
+            "linux"
+          ],
+          "format": "tar.gz",
+          "binary": "bin/nas-iptv.mjs",
+          "url": "https://github.com/JiyeHoo/nas-iptv/releases/download/v1.0.0/nas-iptv-linux-v1.0.0.tar.gz",
+          "sha256": "6bd352de090671fbeca682c3b3e6f398a7c5af58b2014c3030673de54519aeb3"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "homeDir": "home",
+    "defaultWorkspace": "workspace",
+    "allowCustomNasMount": false,
+    "permissionsNote": "只保存订阅配置，不存放录像。"
+  },
+  "runtime": {
+    "adapter": "process",
+    "wrapper": "generic-process",
+    "defaultPort": 3094,
+    "bindHost": "127.0.0.1",
+    "requiresRestartOnOriginsChange": false,
+    "argsTemplate": [
+      "--host",
+      "{{BIND_HOST}}",
+      "--port",
+      "{{PORT}}",
+      "--mount",
+      "{{MOUNT_PATH}}",
+      "--home",
+      "{{HOME_DIR}}"
+    ],
+    "readiness": {
+      "type": "http",
+      "path": "{{MOUNT_PATH}}/readyz",
+      "expectedStatuses": [
+        200
+      ],
+      "timeoutMs": 15000
+    }
+  },
+  "routing": {
+    "defaultSlug": "nas-iptv",
+    "authMode": "relay-gateway-session",
+    "stripPrefix": false,
+    "websocketPaths": []
+  }
+}
