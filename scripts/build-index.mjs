@@ -68,6 +68,12 @@ function buildIndex() {
         manifest = readJson(new URL('manifest.json',directory));
         if (manifest?.id !== entry.name) throw new Error('清单 ID 必须和目录名一致');
         validateTemplate(manifest, {remote:true});
+        if (manifest.defaultDataSubdir !== undefined && !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,62}$/.test(manifest.defaultDataSubdir)) {
+          throw new Error('defaultDataSubdir 须以字母或数字开头，使用英文字母、数字、短横线或下划线，最多 63 字符');
+        }
+        if (manifest.preferredStorage !== undefined && manifest.preferredStorage !== 'hdd') {
+          throw new Error('preferredStorage 只支持 hdd，使用默认位置时请省略此字段');
+        }
       } catch (error) {
         throw new Error('apps/' + entry.name + '/manifest.json · ' + error.message);
       }

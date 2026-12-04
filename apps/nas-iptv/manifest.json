@@ -7,7 +7,7 @@
   "icon": "media",
   "category": "other",
   "categoryLabel": "影音",
-  "defaultDataSubdir": "电视直播订阅",
+  "defaultDataSubdir": "nas-iptv",
   "firstUseHint": "先添加你已有的直播源并选台。需要在电视上看时，再按「电视接入」引导开启局域网订阅。",
   "highlights": [
     "打开应用直接观看、搜索和收藏频道",

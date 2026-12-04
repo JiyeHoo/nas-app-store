@@ -7,7 +7,6 @@
   "icon": "xray",
   "category": "other",
   "categoryLabel": "网络工具",
-  "preferredStorage": "system",
   "defaultDataSubdir": "Xray-Proxy",
   "highlights": [
     "顶栏一键开启或关闭代理，重新开启时恢复已保存的节点、分流模式和端口",

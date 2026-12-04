@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:41:05.551Z",
+  "generatedAt": "2026-12-04T01:19:35.446Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -450,7 +450,7 @@
       "icon": "media",
       "category": "other",
       "categoryLabel": "影音",
-      "defaultDataSubdir": "电视直播订阅",
+      "defaultDataSubdir": "nas-iptv",
       "firstUseHint": "先添加你已有的直播源并选台。需要在电视上看时，再按「电视接入」引导开启局域网订阅。",
       "highlights": [
         "打开应用直接观看、搜索和收藏频道",
@@ -555,7 +555,6 @@
       "icon": "xray",
       "category": "other",
       "categoryLabel": "网络工具",
-      "preferredStorage": "system",
       "defaultDataSubdir": "Xray-Proxy",
       "highlights": [
         "顶栏一键开启或关闭代理，重新开启时恢复已保存的节点、分流模式和端口",
