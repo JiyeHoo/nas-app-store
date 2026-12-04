@@ -2,7 +2,7 @@
 
 # NAS App Relay 社区应用商店
 
-在 NAS 上安装和更新文件管理、摄像头录像、电视直播、AI 助手和代理工具。
+为 NAS App Relay 提供应用目录，让你在 NAS 应用中心发现、安装和更新应用。
 
 [安装应用](#在-nas-上安装) · [浏览目录](#应用目录) · [发布应用](#发布规范) · [公开索引](https://raw.githubusercontent.com/JiyeHoo/nas-app-store/main/index.json)
 
