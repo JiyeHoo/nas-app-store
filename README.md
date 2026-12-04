@@ -103,3 +103,7 @@ Actions 在每次推送到 `main` 后，用 Node.js 24 重建索引并与该提�
 | FileBrowser | [上游图标](https://github.com/filebrowser/filebrowser/blob/v2.63.23/frontend/public/img/icons/android-chrome-192x192.png) · [许可](apps/filebrowser/ICON-LICENSE) |
 | 电视直播订阅 | [应用仓库](https://github.com/JiyeHoo/nas-iptv) · [许可](apps/nas-iptv/ICON-LICENSE) |
 | Xray | [上游图标](https://github.com/XTLS/Xray-docs-next/blob/9c1e02f216d8ae9f59997d7cb31cf84a08a7ab40/docs/public/logo-light.svg)（已转为 PNG） · [许可](apps/xray-proxy/ICON-LICENSE) |
+
+## 应用中心本体版本
+
+`platform/nas-app-relay.json` 记录应用中心本体的稳定版和官方制品摘要。`scripts/build-index.mjs` 将它发布到索引的 `platform.console`，普通应用仍使用 `apps`。先在应用中心仓库发布并验证带标签的 Release，再将 `release-entry.json` 中的版本条目加入清单，更新稳定版指针并重新生成索引。 [应用中心 Releases](https://github.com/JiyeHoo/nas-app-relay/releases)

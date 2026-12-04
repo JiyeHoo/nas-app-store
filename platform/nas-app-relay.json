@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "nas-app-relay",
+  "name": "迅雷 NAS 应用中心",
+  "repo": "JiyeHoo/nas-app-relay",
+  "channels": {
+    "stable": "3.3.0"
+  },
+  "releases": [
+    {
+      "version": "3.3.0",
+      "tag": "v3.3.0",
+      "channel": "stable",
+      "releasedAt": "2026-12-04T09:28:35.576Z",
+      "minNodeVersion": "24.9.0",
+      "pluginHash": "09bf2fdf45ad6a70a029bdfd84d2fefad1bba931f6882f32d2b4d6f8ad1ee9e5",
+      "breaking": false,
+      "summary": "应用中心支持新版提醒、手动更新和故障回滚。",
+      "highlights": [
+        "发现新版会提示，默认关闭自动安装",
+        "支持官方离线安装包和上一版本回滚"
+      ],
+      "releaseNotesUrl": "https://github.com/JiyeHoo/nas-app-relay/releases/tag/v3.3.0",
+      "artifact": {
+        "format": "tar.gz",
+        "filename": "nas-app-relay-console-v3.3.0.tar.gz",
+        "url": "https://github.com/JiyeHoo/nas-app-relay/releases/download/v3.3.0/nas-app-relay-console-v3.3.0.tar.gz",
+        "sha256": "264371abd719150bad83be38d5cbc5f4b86a8668a5053453e0daa0e9d0a936e1",
+        "bytes": 255018
+      }
+    }
+  ]
+}
