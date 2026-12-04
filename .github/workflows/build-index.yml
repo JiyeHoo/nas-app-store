@@ -1,6 +1,8 @@
 name: Validate store index
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
 
