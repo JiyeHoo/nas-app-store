@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:19:35.446Z",
+  "generatedAt": "2026-12-04T01:25:34.902Z",
   "schemaVersion": 1,
   "storeName": "NAS App Relay 社区应用商店",
   "repo": "JiyeHoo/nas-app-store",
@@ -448,7 +448,7 @@
       "summary": "在浏览器里看直播、切换频道，也可把已有的 M3U/HLS 源订阅到局域网电视。",
       "shortDesc": "网页直接看直播、搜台和收藏，也支持电视订阅。",
       "icon": "media",
-      "category": "other",
+      "category": "files",
       "categoryLabel": "影音",
       "defaultDataSubdir": "nas-iptv",
       "firstUseHint": "先添加你已有的直播源并选台。需要在电视上看时，再按「电视接入」引导开启局域网订阅。",
@@ -553,7 +553,7 @@
       "summary": "用浏览器管理容器内的 Xray HTTP 和 SOCKS5 代理，查看流量、管理订阅、分配出口并检测节点连通性。",
       "shortDesc": "容器内通用代理，支持一键开关、四种分流模式和独立 AI 出口。",
       "icon": "xray",
-      "category": "other",
+      "category": "network",
       "categoryLabel": "网络工具",
       "defaultDataSubdir": "Xray-Proxy",
       "highlights": [

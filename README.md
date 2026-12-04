@@ -87,6 +87,7 @@ Actions 在每次推送到 `main` 后，用 Node.js 24 重建索引并与该提�
 | 项目 | 填写要求 |
 | --- | --- |
 | ID 与版本 | 目录名和 `id` 一致，以小写字母开头，使用小写字母、数字和短横线，以字母或数字结尾，最多 63 字符。`dsh`、`custom`、`relay-system-config` 由平台保留。版本用 `X.Y.Z` 或 `X.Y.Z-prerelease`，`defaultVersion` 必须存在于 `versions`。 |
+| 商店分类 | `category` 决定控制台的筛选分组，`categoryLabel` 用于卡片展示。应用确实属于同一组时才共用分类 ID。新增分类后，在控制台验证分类名称和筛选结果。 |
 | 安装包 | 通用应用使用 `single-binary`，支持 `raw` 和 `.tar.gz`。`url` 填公开 GitHub Release 的具体标签和资产文件路径，`sha256` 填 64 位小写十六进制值，可用 `shasum -a 256` 计算。单件最多 384 MiB。归档仅含普通文件和目录，最多 2,000 个成员，普通文件解压总量最多 384 MiB。`binary` 填安装目录内的相对路径。 |
 | 启动与访问 | 使用 `process` 和 `generic-process`，前台运行并监听 `127.0.0.1`，配置本地 HTTP 就绪探针。网关登录用 `relay-gateway-session`，按应用是否自己处理挂载前缀设置 `stripPrefix`。发布前从实际网关路径检查页面资源、API 和用到的 WebSocket。 |
 | 数据目录 | `{{HOME_DIR}}` 用于私有配置，`{{WORKSPACE_DIR}}` 用于用户数据。`defaultDataSubdir` 用英文字母或数字开头，只含英文字母、数字、短横线或下划线，最多 63 字符。省略时使用应用 ID。`preferredStorage` 只在推荐机械硬盘时填 `hdd`，其余省略。 |

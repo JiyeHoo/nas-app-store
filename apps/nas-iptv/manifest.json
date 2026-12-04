@@ -5,7 +5,7 @@
   "summary": "在浏览器里看直播、切换频道，也可把已有的 M3U/HLS 源订阅到局域网电视。",
   "shortDesc": "网页直接看直播、搜台和收藏，也支持电视订阅。",
   "icon": "media",
-  "category": "other",
+  "category": "files",
   "categoryLabel": "影音",
   "defaultDataSubdir": "nas-iptv",
   "firstUseHint": "先添加你已有的直播源并选台。需要在电视上看时，再按「电视接入」引导开启局域网订阅。",

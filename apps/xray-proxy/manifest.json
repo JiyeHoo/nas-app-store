@@ -5,7 +5,7 @@
   "summary": "用浏览器管理容器内的 Xray HTTP 和 SOCKS5 代理，查看流量、管理订阅、分配出口并检测节点连通性。",
   "shortDesc": "容器内通用代理，支持一键开关、四种分流模式和独立 AI 出口。",
   "icon": "xray",
-  "category": "other",
+  "category": "network",
   "categoryLabel": "网络工具",
   "defaultDataSubdir": "Xray-Proxy",
   "highlights": [
